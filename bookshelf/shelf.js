@@ -4,9 +4,15 @@
 const shelves = {
   Current: [
     {
-      title: 'Invisible Cities',
-      author: 'ita: Italo Calvino<br>eng: William Weaver',
-      words: 26688,
+      title: 'To Sleep in a Sea of Stars',
+      author: 'Christopher Paolini',
+      words: 309103,
+      size: 'large',
+    },
+    {
+      title: 'Gerda Malaperis!',
+      author: 'Claude Piron',
+      words: 10821,
       size: 'tiny',
     },
     {
@@ -15,6 +21,14 @@ const shelves = {
       author: 'RJPS',
       words: 37208,
       size: 'small',
+    },
+  ],
+  'Dec 2026': [
+    {
+      title: 'Invisible Cities',
+      author: 'ita: Italo Calvino<br>eng: William Weaver',
+      words: 26688,
+      size: 'tiny',
     },
   ],
   'Nov 2026': [
@@ -235,12 +249,6 @@ const shelves = {
       title: "Assassin's Quest",
       author: 'Robin Hobb',
       words: 332974,
-      size: 'large',
-    },
-    {
-      title: 'To Sleep in a Sea of Stars',
-      author: 'Christopher Paolini',
-      words: 309103,
       size: 'large',
     },
     {
