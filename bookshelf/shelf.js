@@ -4,10 +4,10 @@
 const shelves = {
   Current: [
     {
-      title: 'To Sleep in a Sea of Stars',
-      author: 'Christopher Paolini',
-      words: 309103,
-      size: 'large',
+      title: 'Little Blue<br>Encyclopedia',
+      author: 'Hazel Jane Plante',
+      words: 43853,
+      size: 'small',
     },
     {
       title: 'Gerda Malaperis!',
@@ -323,12 +323,6 @@ const shelves = {
       author: 'Frank Herbert',
       words: 143579,
       size: 'medium',
-    },
-    {
-      title: 'Little Blue<br>Encyclopedia',
-      author: 'Hazel Jane Plante',
-      words: 43853,
-      size: 'small',
     },
     {
       title: 'Family Business',
