@@ -4,10 +4,11 @@
 const shelves = {
   Current: [
     {
-      title: 'Little Blue<br>Encyclopedia',
-      author: 'Hazel Jane Plante',
-      words: 43853,
-      size: 'small',
+      series: 'Dune',
+      entry: '#1',
+      author: 'Frank Herbert',
+      words: 206772,
+      size: 'medium',
     },
     {
       title: 'Gerda Malaperis!',
@@ -24,6 +25,12 @@ const shelves = {
     },
   ],
   'Dec 2026': [
+    {
+      title: 'Little Blue<br>Encyclopedia',
+      author: 'Hazel Jane Plante',
+      words: 43853,
+      size: 'small',
+    },
     {
       title: 'Invisible Cities',
       author: 'ita: Italo Calvino<br>eng: William Weaver',
@@ -274,14 +281,6 @@ const shelves = {
       title: 'Fine Structure',
       author: 'qntm',
       words: 100612,
-      size: 'medium',
-    },
-    {
-      series: 'Dune',
-      entry: '#1',
-      title: 'Dune',
-      author: 'Frank Herbert',
-      words: 206772,
       size: 'medium',
     },
     {
